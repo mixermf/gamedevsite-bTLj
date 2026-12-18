@@ -7,6 +7,11 @@
 .policy-original ul{padding-left:26px;margin:12px 0 22px}
 .policy-original li{padding-left:3px;margin:7px 0}
 .policy-original a{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
+.policy-original .policy-apps{list-style:none;padding:0;margin:0 0 24px;border-bottom:1px solid var(--line)}
+.policy-apps li{display:grid;grid-template-columns:1fr 1fr;align-items:baseline;gap:3px 20px;margin:0;padding:10px 0;border-top:1px solid var(--line);line-height:1.5;break-inside:avoid}
+.policy-apps a{font-weight:700}
+.policy-apps small,.policy-apps code{display:block;color:var(--muted);font-size:14px;overflow-wrap:anywhere}
+@media(max-width:680px){.policy-apps li{grid-template-columns:1fr}}
 .policy-footer{max-width:850px;margin:auto;padding:22px 32px 35px;border-top:1px solid var(--line);font-size:14px}
 .policy-footer a{text-decoration:underline;text-underline-offset:3px}
 @media(max-width:580px){.policy-document{margin-top:20px;padding:0 22px}.policy-document>h1{margin-bottom:30px;padding-bottom:22px}.policy-original h3{font-size:18px;margin-top:32px}.policy-footer{padding-left:22px;padding-right:22px}.site-header nav{font-size:12px}}

@@ -300,8 +300,9 @@
     "source": "https://unilinegames.github.io/site/policy_android_eng.html",
     "copied": "2026-10-07",
     "path": "/policy",
-    "changes": "Added a prominent Privacy Policy heading before the unchanged original document body."
+    "appsChecked": "2026-12-18",
+    "changes": "Listed the ten production apps from Google Play Console with their Google Play titles, package names, store links and developer name. Retained the former Corewake title and the studio contact link."
   },
-  "lastUpdated": "2026-11-23",
-  "updateNote": "Forbidden Island: Lost artefact added from its itch.io page, with a browser play link, prototype status, cover artwork, and five gameplay screenshots. Other projects retain their previous verification dates."
+  "lastUpdated": "2026-12-18",
+  "updateNote": "Updated the privacy policy. Portfolio entries retain their previous verification dates."
 }
